@@ -1,0 +1,20 @@
+$ curl https://api.github.com/repos/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pulls
+
+[
+  {
+    "title": "Fix typo",
+    "state": "open",
+    "head": {
+      "label": "Bhoomika-1307:bug-fix-typo",
+      "repo": {
+        "full_name": "Bhoomika-1307/mcino-Introduction-to-Git-and-GitHub",
+        "fork": true
+      }
+    },
+    "base": {
+      "repo": {
+        "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub"
+      }
+    }
+  }
+]
